@@ -1,3 +1,38 @@
 User-agent: *
 Allow: /
+Disallow: /thanks/
+Disallow: /ja/thanks/
+Disallow: /ko/thanks/
+Disallow: /review-thanks/
+Disallow: /ja/review-thanks/
+Disallow: /ko/review-thanks/
+
+# AI search & assistant crawlers are welcome
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://nomad-path.mn/sitemap.xml
